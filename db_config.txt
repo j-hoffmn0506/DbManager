@@ -1,0 +1,2 @@
+My DB|Host=localhost;Username=postgres;Password=qwerty123;Database=NewHotel
+Evgeny's DB|Host=localhost;Username=postgres;Password=qwerty123;Database=EvgenyHotel

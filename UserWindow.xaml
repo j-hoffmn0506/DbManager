@@ -1,0 +1,26 @@
+﻿<Window x:Class="DynamicDbManager.UserWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Кабинет пользователя" Height="300" Width="400" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#F0F0F0" Padding="10" BorderBrush="LightGray" BorderThickness="0,0,0,1">
+            <Grid>
+                <StackPanel Orientation="Vertical" VerticalAlignment="Center">
+                    <TextBlock x:Name="TxtUserTitle" Text="Пользователь" FontWeight="Bold"/>
+                    <TextBlock x:Name="TxtDbTitle" Text="БД" FontSize="10" Foreground="Gray"/>
+                </StackPanel>
+                <Button Content="Выйти" HorizontalAlignment="Right" Width="60" Click="BtnLogout_Click"/>
+            </Grid>
+        </Border>
+
+        <StackPanel Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="Добро пожаловать!" FontSize="20" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+            <TextBlock Text="Упс, тут пока ничего нет." Foreground="Gray" HorizontalAlignment="Center"/>
+        </StackPanel>
+    </Grid>
+</Window>
